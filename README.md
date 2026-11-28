@@ -6,9 +6,9 @@ I build and test AI systems that have to be right: LLM evaluation, verification 
 
 ### What I work on
 
-- **LLM evaluation.** I built and own the evaluation pipeline for a Claude-powered, tool-calling assistant: 54 anonymised scenario tests scored for tool choice, facts, format and refusal of unsafe requests; a regression gate that stops a prompt or model change shipping if it breaks earlier behaviour; and a record of every run (pass rate, tokens, latency).
+- **LLM evaluation.** I built the evaluation pipeline for a Claude-powered, tool-calling assistant: 54 anonymised scenario tests scored for tool choice, facts, format and refusal of unsafe requests; a regression gate that stops a prompt or model change shipping if it breaks earlier behaviour; and a record of every run (pass rate, tokens, latency).
 - **Verifying what LLMs say.** My PhD system, [ATLASky-AI](https://github.com/rodaw92/AtlaSkI-AI), checks each LLM-generated fact against physical laws and engineering standards using explicit rules, with no labelled ground truth needed at runtime. Across four datasets it cut wrong facts accepted as correct by 39-57% and beat three published verifiers, including GPT-4o as a judge.
-- **AI agents in production.** I lead design and development of MIDASMind, where AI agents and vision models draft aerospace inspection documents from engineering drawings.
+- **AI agents in production.** I lead design and development of projects, where AI agents and vision models draft.
 - **Knowledge graphs and LLMs.** Knowledge-graph retrieval that gives engineers grounded, traceable answers, and the [aerospace inspection ontology](https://github.com/rodaw92/Aerospace-Ontology) behind our move from a relational database to a graph.
 
 Most of my industry work lives in private repositories. The public pieces are pinned below.
